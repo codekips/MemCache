@@ -31,7 +31,7 @@ public abstract class AbstractInmemCache<K,V> implements ICache<K,V> {
 
 
     public boolean isFull(){
-        return keyValMap.size() == this.capacity - 1;
+        return keyValMap.size() == this.capacity;
     }
     @Override
     public Optional<V> get(K key){
